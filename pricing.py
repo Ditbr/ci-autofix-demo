@@ -1,4 +1,4 @@
-def subtotal(prices, currency):
+def subtotal(prices):
     return sum(prices)
 
 
