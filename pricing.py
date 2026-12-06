@@ -1,5 +1,5 @@
 def subtotal(prices):
-    return max(prices)
+    return sum(prices)
 
 
 def shipping_fee(order_total):
